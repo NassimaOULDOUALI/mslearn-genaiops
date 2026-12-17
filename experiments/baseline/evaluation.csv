@@ -1,0 +1,6 @@
+test_prompt,agent_response_excerpt,intent_resolution,relevance,groundedness,comments
+day-hike-gear,"Essential gear (must-haves)",5,4,3,"Comprehensive checklist but verbose and incomplete heat stroke guidance"
+overnight-camping,"Basic trip plan (do this first)",5,4,4,"Comprehensive beginner preparation but excessive detail"
+three-day-backpacking,"Key October mountain hazards",5,5,4,"Relevant seasonal risks and practical contingency planning"
+winter-hiking,"Winter-specific gear checklist",5,5,3,"Strong gear coverage but incorrect caffeine recommendation for hypothermia"
+trail-difficulty,"Quick way to judge a trail",5,4,4,"Useful assessment framework but generic fitness thresholds"
