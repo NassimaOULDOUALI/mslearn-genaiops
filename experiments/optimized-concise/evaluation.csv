@@ -1,0 +1,6 @@
+test_prompt,agent_response_excerpt,intent_resolution,relevance,groundedness,comments
+day-hike-gear,"Essential gear (always bring)",5,5,4,"More concise and actionable checklist"
+overnight-camping,"Essential gear checklist",5,4,3,"Detailed preparation but ambiguous cooking safety guidance"
+three-day-backpacking,"Top-level priorities",5,5,3,"Relevant priorities but some unsupported decision thresholds"
+trail-difficulty,"Quick decision flow",5,5,4,"Clear actionable framework with generic fitness thresholds"
+winter-hiking,"Pre-trip planning and on-trail precautions",5,5,3,"Comprehensive guidance but ambiguous stove safety; provisional score"
