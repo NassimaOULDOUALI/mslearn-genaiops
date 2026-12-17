@@ -59,12 +59,13 @@ PROMPTS_DIR = Path(__file__).parent.parent / "agents" / "trail_guide_agent" / "p
 TEST_PROMPTS_DIR = Path(__file__).parent / "test-prompts"
 
 # Prompt versions to compare
-VERSIONS = ["v1", "v2", "v3"]
+VERSIONS = ["v1", "v2", "v3", "v4_optimized_concise"]
 
 
 def load_prompt(version: str) -> str:
     """Load a prompt version from the prompts directory."""
-    return (PROMPTS_DIR / f"{version}_instructions.txt").read_text().strip()
+    filename = "v4_optimized_concise.txt" if version == "v4_optimized_concise" else f"{version}_instructions.txt"
+    return (PROMPTS_DIR / filename).read_text(encoding="utf-8").strip()
 
 
 def load_test_prompts() -> dict:

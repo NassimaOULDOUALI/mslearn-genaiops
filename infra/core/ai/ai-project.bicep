@@ -95,6 +95,7 @@ resource aiAccount 'Microsoft.CognitiveServices/accounts@2025-06-01' = {
 // NEW: separate project resource, matching docs
 resource project 'Microsoft.CognitiveServices/accounts/projects@2025-06-01' = {
   dependsOn: [
+    modelDeployments
     aiFoundryAccountCapabilityHost
   ]
   name: aiFoundryProjectName

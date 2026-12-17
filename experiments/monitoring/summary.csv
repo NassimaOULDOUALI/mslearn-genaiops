@@ -1,0 +1,5 @@
+version,tests,avg_latency_s,total_tokens,prompt_tokens,completion_tokens
+V1,5,7.23,5005,339,4666
+V2,5,15.91,11756,549,11207
+V3,5,18.98,12240,829,11411
+V4_OPTIMIZED_CONCISE,5,16.31,11284,439,10845
